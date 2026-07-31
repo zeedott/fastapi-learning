@@ -1,0 +1,57 @@
+[
+  {
+    "id": "p001",
+    "name": "Ahmed Khan",
+    "age": 35,
+    "gender": "Male",
+    "phone": "+92-300-1234567",
+    "email": "ahmed.khan@example.com",
+    "diagnosis": "Type 2 Diabetes",
+    "blood_group": "B+",
+    "address": "Lahore, Pakistan"
+  },
+  {
+    "id": "p002",
+    "name": "Fatima Ali",
+    "age": 28,
+    "gender": "Female",
+    "phone": "+92-301-2345678",
+    "email": "fatima.ali@example.com",
+    "diagnosis": "Migraine",
+    "blood_group": "A+",
+    "address": "Karachi, Pakistan"
+  },
+  {
+    "id": "p003",
+    "name": "Usman Raza",
+    "age": 42,
+    "gender": "Male",
+    "phone": "+92-302-3456789",
+    "email": "usman.raza@example.com",
+    "diagnosis": "Hypertension",
+    "blood_group": "O+",
+    "address": "Islamabad, Pakistan"
+  },
+  {
+    "id": "p004",
+    "name": "Ayesha Malik",
+    "age": 31,
+    "gender": "Female",
+    "phone": "+92-303-4567890",
+    "email": "ayesha.malik@example.com",
+    "diagnosis": "Asthma",
+    "blood_group": "AB+",
+    "address": "Multan, Pakistan"
+  },
+  {
+    "id": "p005",
+    "name": "Bilal Ahmed",
+    "age": 50,
+    "gender": "Male",
+    "phone": "+92-304-5678901",
+    "email": "bilal.ahmed@example.com",
+    "diagnosis": "Arthritis",
+    "blood_group": "O-",
+    "address": "Rawalpindi, Pakistan"
+  }
+]
