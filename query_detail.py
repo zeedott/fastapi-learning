@@ -39,4 +39,4 @@ def get_patients_by_age_range(
     raise HTTPException(
         status_code=404,
         detail="No patients found"
-    )   
+    )    
